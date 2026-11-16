@@ -8,12 +8,14 @@
 
 > What engineering students in China, Japan, South Korea and Singapore need beyond the degree: free courses, exams, internships, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 16 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Study for Free](#study-for-free)
 - [Exams & Licensing](#exams--licensing)
+- [Internships & Co-ops](#internships--co-ops)
+- [Research Programs](#research-programs)
 
 ## Study for Free
 
@@ -95,6 +97,74 @@
 - [Chartered Engineering Registry (IES)](https://cebsg.org/) - Chartered titles for engineers, technologists and technicians across sectors, with a CPD framework.
 - [APEC Engineer Register (IES)](https://www.ies.org.sg/registries/apec-engineer-registration/) - For professional engineers with seven or more years of experience; aids recognition across APEC economies.
 - [ASEAN Engineering Register (IES)](https://www.ies.org.sg/registries/aer-asean-engineering-register/) - Register set up by ASEAN engineering organisations to promote recognition of ASEAN engineers.
+
+## Internships & Co-ops
+
+### China
+
+- [MSRA Stars of Tomorrow Internship (微软亚洲研究院明日之星实习生项目)](https://www.microsoft.com/en-us/research/academic-program/tomorrowstars-zh-cn/) - Research internships at Microsoft Research Asia, which offers 400+ places a year to students in Asia-Pacific.
+- [Open Source Promotion Plan (开源之夏)](https://summer.ospp.ac.cn/) - Institute of Software (CAS) summer program where students complete mentored tasks for community projects.
+- [openEuler Open Source Internship (openEuler开源实习)](https://www.openeuler.org/zh/internship/) - Remote program where students earn points on mentored community tasks toward a certificate and pay.
+- [CSC International Organization Internship Program (国际组织实习项目)](https://www.csc.edu.cn/chuguo/s/4102) - State funding for students to intern 3 to 12 months at UN agencies and similar bodies overseas.
+- [DJI Campus Recruiting (大疆校园招聘)](https://careers.dji.com/zh-CN/campus) - Year-round student internships, graduate hiring and a dedicated channel for RoboMaster team members.
+- [Shixiseng (实习僧)](https://www.shixiseng.com/) - Internship and campus job board for university students, with listings from companies across China.
+
+### Japan
+
+- [IAESTE Japan (イアエステ)](https://www.iaeste.or.jp/) - Technical internship exchange sending Japanese STEM students abroad and hosting foreign interns in Japan.
+- [National Civil Service Work Experience Events (職場体験イベント情報)](https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/recruit/summerintern/index.html) - Cabinet Bureau listing of ministry internships and work experience events for students, mostly in summer.
+- [JAXA Internship (JAXAインターンシップ)](https://www.jaxa.jp/about/employ/internship_j.html) - Themed internships across Japan's space agency sites; each year's call is posted around April 1.
+- [Preferred Networks Internship (PFNインターンシップ)](https://www.preferred.jp/en/careers/internship) - Paid AI research and engineering internships at a Tokyo AI company, at 2,500 yen per hour for students.
+- [NIMS Internship Program (NIMSインターンシップ制度)](https://www.nims.go.jp/hr-development/internship.html) - Materials science research internships for university, graduate and KOSEN students from Japan or abroad.
+
+### South Korea
+
+- [Youth Work Experience Portal (청년일경험 포털)](https://yw.work24.go.kr/main.do) - Ministry of Employment and Labor portal for youth internships, project-based work and company visit programs.
+- [Government Youth Internships (중앙부처 청년인턴)](https://www.2030db.go.kr/user/youthIntern/selectYouthInternList.do) - Listings of youth intern openings at central government ministries and agencies on the Youth Talent DB site.
+- [UST Research Internship (UST 연구인턴십)](https://www.ust.ac.kr/admission/sub03_02.do) - Summer and winter internships at national research institutes for Korean undergrads, with a 1.2M won stipend.
+- [ETRI Research Trainee Program (ETRI 연구연수생)](https://www.etri.re.kr/kor/bbs/list.etri?b_board_id=ETRI39) - ETRI's winter and summer youth internships for undergrads, plus graduate student researcher openings.
+
+### Singapore
+
+- [GovTech Internships](https://www.tech.gov.sg/careers/students-and-graduates/internships/) - Three to six month tech and non-tech internships on national digital projects for students.
+- [DSTA Internships](https://www.dsta.gov.sg/joinus/studentprogrammes/internships) - Defence engineering and technology internships for polytechnic students and undergraduates.
+- [DSTA Technology Undergraduate Programme (Tech UP)](https://www.dsta.gov.sg/joinus/studentprogrammes/techup) - Internship, curated learning and networking for undergraduates in engineering, computing or digital tech.
+- [HTX Internship Programme](https://www.htx.gov.sg/join-us/internships) - Home Team science and technology internships, from robotics to CBRNE, for students and graduates.
+- [SIT Integrated Work Study Programme (IWSP)](https://www.singaporetech.edu.sg/integrated-work-study-programme) - Compulsory 8 to 12 months of paid, relevant work built into every SIT degree programme.
+- [NUS Overseas Colleges (NOC)](https://nusx.edu.sg/programmes/noc) - NUS students intern at startups for up to a year in Singapore or abroad, alongside entrepreneurship study.
+- [AI Apprenticeship Programme (AIAP)](https://aiap.sg/apprenticeship/) - 6 or 9 month AI engineering apprenticeship for Singapore citizens, with a SGD 4,000 monthly stipend.
+
+## Research Programs
+
+### China
+
+- [National Undergraduate Innovation and Entrepreneurship Training Program (国家级大学生创新创业训练计划)](http://gjcxcy.bjtu.edu.cn/) - Platform for MOE-backed undergraduate projects in innovation training, startup training and startup practice.
+- [One Student One Chip (一生一芯)](https://ysyx.oscc.cc/) - Free UCAS and ICT-CAS program where students design a processor chip; current students get free tape-out.
+- [NSFC Young Student Basic Research Program (国家自然科学基金青年学生基础研究项目)](https://www.nsfc.gov.cn/) - Grants of 300,000 yuan for selected PhD students, nominated by their universities, to lead their own research.
+- [MSRA StarLeap Program (微软亚洲研究院星跃计划)](https://www.microsoft.com/en-us/research/academic-program/starleap-zh-cn/) - Six to twelve month research projects with Microsoft Research Asia teams for master's and PhD students.
+
+### Japan
+
+- [JSPS Research Fellowships for Young Scientists (特別研究員)](https://www.jsps.go.jp/english/e-pd/) - Competitive fellowships that pay doctoral students (DC1, DC2) a stipend, with research grants available.
+- [RIKEN Junior Research Associate (大学院生リサーチ・アソシエイト)](https://www.riken.jp/en/careers/programs/jra/) - Paid part-time positions for doctoral students doing their thesis research in RIKEN labs.
+- [MITOU IT Program (未踏IT人材発掘・育成事業)](https://www.ipa.go.jp/jinzai/mitou/it/) - IPA program where creators under 25 develop their own software ideas under experienced project managers.
+- [OIST Research Internship](https://www.oist.jp/admissions/research-internship/program-description) - Lab placements of 4 to 6 months at OIST in Okinawa, with a round-trip flight and housing funded.
+
+### South Korea
+
+- [KIST Student Programs (KIST 학생모집)](https://kist.re.kr/ko/notice/recruiting-students.do) - KIST recruitment of graduate student researchers, trainees and KIST School (UST) research interns.
+- [AI·SW Maestro (AI·SW 마에스트로)](https://www.swmaestro.ai/sw/main/main.do) - Program where selected trainees build AI and software projects with expert mentors, with a startup track.
+- [Best of the Best (BoB, 차세대 보안리더 양성 프로그램)](https://bobedu.kr/) - KISA's eight-month security training for students and non-employed people, with five specialist tracks.
+- [UST (과학기술연합대학원대학교)](https://www.ust.ac.kr/) - Graduate school where master's and PhD students study and do research inside government research institutes.
+- [BK21 FOUR (4단계 두뇌한국21)](https://bk21four.nrf.re.kr/) - NRF program funding graduate education and research units at universities to train future researchers.
+
+### Singapore
+
+- [A*STAR Research Internship Award (ARIA)](https://www.a-star.edu.sg/scholarships/home/student-awards/astar-research-internship-award-%28aria%29) - 12 to 24 week research internships for Singaporean undergraduates from year two, with a CGPA of 4.0 or above.
+- [Research Attachments at A*STAR Research Institutes](https://www.a-star.edu.sg/scholarships/home/research-projects/research-attachments-at-astar-research-institutes) - Attachments of at least two months, open all year to Singaporean and international students.
+- [A*STAR Research Attachment Programme (ARAP)](https://www.a-star.edu.sg/scholarships/home/international-awards/astar-research-attachment-programme-arap) - Lets PhD students from overseas universities research at A*STAR for 1 to 2 years under joint supervision.
+- [Undergraduate Research Experience on Campus (URECA), NTU](https://www.ntu.edu.sg/ureca) - University-wide 11-month research programme with a faculty mentor; completion earns elective credits.
+- [NRF Fellowship](https://www.nrf.gov.sg/grants/nrff/) - Five-year research grant and tenure-track post for early-career researchers of any nationality.
 
 ## Contributing
 
