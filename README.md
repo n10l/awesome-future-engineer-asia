@@ -8,7 +8,7 @@
 
 > What engineering students in China, Japan, South Korea and Singapore need beyond the degree: free courses, exams, internships, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 16 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 17 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -16,6 +16,7 @@
 - [Exams & Licensing](#exams--licensing)
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
+- [Scholarships & Funding](#scholarships--funding)
 
 ## Study for Free
 
@@ -165,6 +166,43 @@
 - [A*STAR Research Attachment Programme (ARAP)](https://www.a-star.edu.sg/scholarships/home/international-awards/astar-research-attachment-programme-arap) - Lets PhD students from overseas universities research at A*STAR for 1 to 2 years under joint supervision.
 - [Undergraduate Research Experience on Campus (URECA), NTU](https://www.ntu.edu.sg/ureca) - University-wide 11-month research programme with a faculty mentor; completion earns elective credits.
 - [NRF Fellowship](https://www.nrf.gov.sg/grants/nrff/) - Five-year research grant and tenure-track post for early-career researchers of any nationality.
+
+## Scholarships & Funding
+
+### China
+
+- [China Scholarship Council (国家留学基金管理委员会)](https://www.csc.edu.cn/) - Government agency that funds Chinese students and scholars to study, do research or intern abroad.
+- [CSC State-Sponsored Postgraduate Program (国家建设高水平大学公派研究生项目)](https://www.csc.edu.cn/chuguo/s/4032) - Funds a full PhD abroad (36 to 48 months) or a joint PhD research stay abroad (6 to 24 months).
+- [National Scholarships and Student Aid (国家奖学金与学生资助)](https://www.xszz.edu.cn/n40/c7154/content.html) - Explains the 10,000-yuan undergraduate award, graduate awards, need-based grants and state student loans.
+- [ByteDance Scholarship (字节跳动奖学金)](https://scholarship.bytedance.com/) - Annual award for students at any degree level researching AI, computer science or basic sciences.
+- [National Postdoctoral Funding Program (国家资助博士后研究人员计划)](https://www.chinapostdoctor.org.cn/) - Two-year support for new postdocs in three tiers; tier A, the Boxin plan, pays 280,000 yuan a year.
+
+### Japan
+
+- [JASSO Scholarships (日本学生支援機構 奨学金)](https://www.jasso.go.jp/shogakukin/) - Japan's national student aid, with grant and loan scholarships for university and graduate students.
+- [JASSO Study Abroad Scholarships (海外留学のための奨学金)](https://www.jasso.go.jp/ryugaku/scholarship_a/index.html) - Grants and loans for Japanese students going abroad, including support for full bachelor's, master's and PhDs.
+- [TOBITATE! Study Abroad JAPAN (トビタテ！留学JAPAN)](https://tobitate-mext.jasso.go.jp/) - MEXT public-private program giving non-repayable grants to university students for self-designed study abroad.
+- [JST SPRING (次世代研究者挑戦的研究プログラム)](https://www.jst.go.jp/jisedai/spring/) - Funds doctoral students' research and career development through projects at participating universities.
+- [Nakajima Foundation (中島記念国際交流財団)](https://www.nakajimafound.or.jp/) - Scholarships for Japanese students at graduate schools abroad, plus research grants for young researchers.
+- [Funai Overseas Scholarship (船井情報科学振興財団)](https://funaifoundation.jp/scholarship/en/scholarship_guidelines_phd.html) - Funding for Japanese students pursuing PhDs at overseas graduate schools in science and technology.
+
+### South Korea
+
+- [KOSAF (한국장학재단)](https://www.kosaf.go.kr/) - National agency for government scholarships, including income-linked and work-study awards, and student loans.
+- [Presidential Science Scholarship (대통령과학장학금)](https://www.kosaf.go.kr/ko/scholar.do?pg=scholarship05_05_01) - KOSAF scholarship for outstanding science and engineering students with strong research potential.
+- [National Science and Engineering Scholarship (국가우수장학금(이공계))](https://www.kosaf.go.kr/ko/scholar.do?pg=scholarship05_06_01) - KOSAF merit scholarship that draws top students into science and engineering majors.
+- [Kwanjeong Educational Foundation (관정이종환교육재단)](https://www.ikef.or.kr/page.php?id=%2Fkj%2Fscholar_schedule) - Private foundation offering domestic and overseas scholarships for undergraduate, graduate and postdoc study.
+- [Hyundai Motor Chung Mong-Koo Scholarship (현대차 정몽구 스칼러십)](https://www.hyundai-cmkfoundation.org/usr/com/scholarship) - Science and technology track paying 6M won per semester to undergrads and 7M won to graduate students.
+
+### Singapore
+
+- [PSC Scholarships](https://www.psc.gov.sg/scholarships/) - Public Service undergraduate scholarships; current undergraduates can apply until their penultimate year.
+- [Scholarships@Gov](https://www.scholarships.gov.sg/) - Search Singapore Public Service scholarships by career pathway, from infrastructure to the economy.
+- [A*STAR National Science Scholarship (BS-PhD)](https://www.a-star.edu.sg/scholarships/home/scholarships) - Through-train funding from undergraduate study to a PhD; non-Singaporeans must become PRs before starting.
+- [A*STAR Graduate Scholarship (AGS)](https://www.a-star.edu.sg/scholarships/home/scholarships/ags--scholarship) - Funds up to four years of PhD study at a Singapore university in STEM, semiconductor, quantum or computing.
+- [Smart Nation Scholarship](https://www.tech.gov.sg/careers/students-and-graduates/smart-nation-scholarship/) - Tech scholarship offered jointly by GovTech, CSA and IMDA; GovTech scholars enter its graduate programme.
+- [DSTA Scholarship](https://www.dsta.gov.sg/joinus/scholarships) - For engineering, digital and science degrees in Singapore or abroad, with internships at DSTA, DSO and CSIT.
+- [AISG PhD Fellowship Programme](https://aisingapore.org/research/phd-fellowship-programme/) - Funds AI PhDs at Singapore universities with a stipend of up to S$6,700 a month; open to all nationalities.
 
 ## Contributing
 
