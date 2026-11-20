@@ -8,7 +8,7 @@
 
 > What engineering students in China, Japan, South Korea and Singapore need beyond the degree: free courses, exams, internships, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 17 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 20 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -17,6 +17,7 @@
 - [Internships & Co-ops](#internships--co-ops)
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
+- [Competitions](#competitions)
 
 ## Study for Free
 
@@ -203,6 +204,52 @@
 - [Smart Nation Scholarship](https://www.tech.gov.sg/careers/students-and-graduates/smart-nation-scholarship/) - Tech scholarship offered jointly by GovTech, CSA and IMDA; GovTech scholars enter its graduate programme.
 - [DSTA Scholarship](https://www.dsta.gov.sg/joinus/scholarships) - For engineering, digital and science degrees in Singapore or abroad, with internships at DSTA, DSO and CSIT.
 - [AISG PhD Fellowship Programme](https://aisingapore.org/research/phd-fellowship-programme/) - Funds AI PhDs at Singapore universities with a stipend of up to S$6,700 a month; open to all nationalities.
+
+## Competitions
+
+### China
+
+- [China International College Students' Innovation Competition (中国国际大学生创新大赛)](https://cy.ncss.cn/) - MOE contest for student innovation and startup projects, including an industry track based on company briefs.
+- [Challenge Cup (挑战杯)](https://www.tiaozhanbei.net/) - National contest series for student research works and business plans, run by the Youth League and partners.
+- [Contemporary Undergraduate Mathematical Contest in Modeling (全国大学生数学建模竞赛)](https://www.mcm.edu.cn/) - Annual team contest run by CSIAM since 1992; more than 89,000 teams entered in 2026.
+- [National Undergraduate Electronics Design Contest (全国大学生电子设计竞赛)](http://nuedc.xjtu.edu.cn/) - Four-day team contest where students design and build electronic systems for problems released online.
+- [RoboMaster (机甲大师)](https://www.robomaster.com/) - University robot combat contest where teams build and program robots; part of the national robot contest.
+- [Robocon China (全国大学生机器人大赛ROBOCON)](https://www.robocon.org.cn/) - Annual university robot contest since 2002; the winning team represents China at ABU's Asia-Pacific event.
+- [Formula Student China (中国大学生方程式系列赛事)](https://www.formulastudent.cn/) - SAE-China series where student teams design and race combustion, electric and driverless formula cars.
+- [China Collegiate Programming Contest (中国大学生程序设计竞赛)](https://ccpc.io/) - Team algorithm contest held at several host universities each season, followed by a final.
+- [China College IC Competition (全国大学生集成电路创新创业大赛)](https://univ.ciciec.com/) - Integrated circuit contest run by MIIT's talent center, with company-set chip design and application tracks.
+- [National College Student Information Security Contest (全国大学生信息安全竞赛)](http://www.ciscn.cn/) - Cybersecurity contest for students with a hands-on practice track and a project works track.
+
+### Japan
+
+- [NHK Student Robocon (NHK学生ロボコン)](https://official-robocon.com/gakusei/) - Annual robot contest for university and KOSEN teams, played under ABU Robocon rules.
+- [KOSEN Robocon (高専ロボコン)](https://official-robocon.com/kosen/) - Annual contest where technical college (KOSEN) teams build robots for a new task each year.
+- [Student Formula Japan (学生フォーミュラ日本大会)](https://www.jsae.or.jp/formula/) - JSAE event where student teams design, build and race formula cars in EV and combustion classes.
+- [Japan Automotive AI Challenge (自動運転AIチャレンジ)](https://www.jsae.or.jp/jaaic/index/) - JSAE autonomous driving software contest with online qualifiers, a final round, tutorials and AI lectures.
+- [ICPC Asia Yokohama Regional (ICPCアジア地区横浜大会)](https://icpc.jp/) - Japan's ICPC regional, where university teams that pass the domestic round compete for World Finals spots.
+- [AtCoder](https://atcoder.jp/) - Weekly online programming contests for beginners to experts, with a rating system and past problems.
+- [ISUCON](https://isucon.net/) - Web performance tuning contest where teams speed up a given web service within set rules.
+- [SECCON](https://www.seccon.jp/) - Security CTF contest and conference series in Japan, with beginner-level and women-focused CTF events.
+- [Birdman Rally (鳥人間コンテスト)](https://www.ytv.co.jp/birdman/) - Yomiuri TV contest where teams fly self-built human-powered aircraft and gliders, held near Hikone, Shiga.
+
+### South Korea
+
+- [SCPC (삼성 대학생 프로그래밍 챌린지)](https://research.samsung.com/scpc) - Samsung's annual contest for university students, with algorithm and AI agent tracks and offline finals.
+- [ICPC Asia Seoul Regional](https://icpckorea.org/) - Korea's ICPC regional contest for university teams, held after a preliminary round.
+- [UCPC (전국 대학생 프로그래밍 대회 동아리 연합)](https://ucpc.me/) - Programming contest and seminars run by a union of Korean university competitive programming clubs.
+- [KSAE Student Car Competitions (대학생 자작자동차대회)](https://www.ksae.org/jajak/) - Events where student teams build Baja, formula, autonomous and smart e-mobility vehicles, run by KSAE.
+- [International Robot Contest (국제로봇콘테스트)](https://irchub.kr/) - Yearly robot contest with 12 events, including intelligent robot and AI autonomous driving divisions.
+- [CODEGATE](https://www.codegate.org/) - Security conference in Seoul with an international CTF hacking contest and hands-on trainings.
+- [DACON](https://dacon.io/) - AI and data science competition platform hosting public, corporate and university challenges in Korea.
+
+### Singapore
+
+- [BrainHack](https://www.dsta.gov.sg/joinus/studentprogrammes/brainhack) - DSTA hackathon with workshops and talks across cybersecurity, AI, space tech, software and robotics.
+- [National Robotics Competition (NRC)](https://www.science.edu.sg/whats-on/for-schools/competitions/national-robotics-competition) - Science Centre robotics contest; its Tertiary category for ages 17 to 20 suits polytechnic and ITE students.
+- [Hack&Roll](https://hacknroll.org/) - 24-hour student hackathon run by NUS Hackers; a waitlist is open for the 2027 edition.
+- [Singapore AUV Challenge (SAUVC)](https://sauvc.org/) - Underwater robotics contest run by IEEE OES Singapore and open worldwide; the 2027 edition is in February.
+- [Singapore Embodied AI Challenge for Manufacturing](https://nrp.gov.sg/SGEAIchallenge/) - Teams build robotic assembly systems in simulation, then on real robots; the grand finals are in March 2027.
+- [What The Hack (SUTD)](https://root.sutd.edu.sg/WhatTheHack2026) - 36-hour hardware and software hackathon, open to students from secondary school to university.
 
 ## Contributing
 
