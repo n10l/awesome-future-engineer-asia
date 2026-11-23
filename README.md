@@ -8,7 +8,7 @@
 
 > What engineering students in China, Japan, South Korea and Singapore need beyond the degree: free courses, exams, internships, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 20 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 23 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Research Programs](#research-programs)
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
+- [Professional Bodies](#professional-bodies)
 
 ## Study for Free
 
@@ -250,6 +251,49 @@
 - [Singapore AUV Challenge (SAUVC)](https://sauvc.org/) - Underwater robotics contest run by IEEE OES Singapore and open worldwide; the 2027 edition is in February.
 - [Singapore Embodied AI Challenge for Manufacturing](https://nrp.gov.sg/SGEAIchallenge/) - Teams build robotic assembly systems in simulation, then on real robots; the grand finals are in March 2027.
 - [What The Hack (SUTD)](https://root.sutd.edu.sg/WhatTheHack2026) - 36-hour hardware and software hackathon, open to students from secondary school to university.
+
+## Professional Bodies
+
+### China
+
+- [China Association for Science and Technology (中国科学技术协会)](https://www.cast.org.cn/) - National federation of Chinese science and engineering societies, with talent and science outreach programs.
+- [China Computer Federation (中国计算机学会)](https://www.ccf.org.cn/) - Computing society behind CSP certification, NOI and the CNCC conference, with a recommended venue list.
+- [Chinese Institute of Electronics (中国电子学会)](https://www.cie.org.cn/) - Electronics society behind the World Robot Contest, a graduate electronic design contest and a RISC-V contest.
+- [Chinese Mechanical Engineering Society (中国机械工程学会)](https://www.cmes.org/) - Runs a national student mechanical innovation contest and intelligent manufacturing engineer assessment.
+- [Chinese Association for Artificial Intelligence (中国人工智能学会)](https://www.caai.cn/) - National AI society with individual and organizational membership and committees for AI subfields.
+- [Chinese Society for Electrical Engineering (中国电机工程学会)](https://www.csee.org.cn/) - Society for electrical power engineers; also handles CIGRE membership registration in China.
+- [Society of Automotive Engineers of China (中国汽车工程学会)](https://www.sae-china.org/) - Automotive society with over 66,000 student members; organizes Formula Student China and Baja contests.
+- [IEEE China Student Branches (IEEE中国学生分会)](https://cn.ieee.org/china_student/) - Lists the 89 IEEE student groups at mainland Chinese universities (Feb 2026) and the steps to found one.
+
+### Japan
+
+- [JSME (日本機械学会)](https://www.jsme.or.jp/) - Mechanical engineering society with student membership, conferences, seminars and research divisions.
+- [IEEJ (電気学会)](https://www.iee.jp/) - Electrical engineering society with student membership and events such as the U-21 student research meeting.
+- [IEICE (電子情報通信学会)](https://www.ieice.org/) - Society for electronics, information and communication engineering, with conferences and journals.
+- [IPSJ (情報処理学会)](https://www.ipsj.or.jp/) - Computing society with student and junior memberships, research groups, conferences and student events.
+- [JSCE (土木学会)](https://www.jsce.or.jp/) - Civil engineering society publishing journals and running conferences, committees and CPD programs.
+- [SCEJ (化学工学会)](https://www.scej.org/) - Chemical engineering society with student presentation meetings and a chemical engineer certification scheme.
+- [JSAI (人工知能学会)](https://www.ai-gakkai.or.jp/) - AI research society with conferences and seminars, a student forum and learning resources on AI.
+- [RSJ (日本ロボット学会)](https://www.rsj.or.jp/) - Robotics society running an annual academic conference, robotics seminars and programs for women engineers.
+
+### South Korea
+
+- [KSME (대한기계학회)](https://ksme.or.kr/main/) - Mechanical engineering society with conferences, divisions, research groups and journals such as JMST.
+- [KIEE (대한전기학회)](https://www.kiee.or.kr/) - Electrical engineering society publishing journals and holding conferences and academic exchanges.
+- [IEIE (대한전자공학회)](https://www.theieie.org/) - Electronics engineering society with conferences, journals, awards and regional branches.
+- [KICS (한국통신학회)](https://www.kics.or.kr/) - ICT and communications society founded in 1974, with conferences, journals and member services.
+- [KIISE (한국정보과학회)](https://www.kiise.or.kr/academy/main/main.fa) - Computer science society with conferences, contests, journals such as JCSE, research groups and a job board.
+- [KIChE (한국화학공학회)](https://www.kiche.or.kr/) - Chemical engineering society with conferences, journals, division committees and regional branches.
+- [AIK (대한건축학회)](https://www.aik.or.kr/) - Architecture and building engineering society with periodicals, academic conferences and regular events.
+- [KSAE (한국자동차공학회)](https://www.ksae.org/index.php) - Automotive engineering society that publishes Auto Journal and runs the national student car competitions.
+- [KROS (한국로봇학회)](https://kros.org/) - Robotics society with domestic and international conferences, journals and research groups.
+- [KPEA (한국기술사회)](https://www.kpea.or.kr/) - Association of licensed Professional Engineers (기술사) offering CPD training, career records and job listings.
+
+### Singapore
+
+- [Institution of Engineers Singapore (IES)](https://www.ies.org.sg/membership/student-member-information/) - National engineering body; full-time engineering students at local ITEs, polys and universities join free.
+- [IEEE Singapore Section](https://ieeesingapore.org/) - Local IEEE section coordinating technical chapters, affinity groups and university student branches.
+- [Association of Information Security Professionals (AiSP)](https://www.aisp.sg/) - Cybersecurity body behind the QISP certification, with communities of practice and student mentoring.
 
 ## Contributing
 
