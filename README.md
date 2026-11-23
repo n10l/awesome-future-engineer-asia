@@ -19,6 +19,7 @@
 - [Scholarships & Funding](#scholarships--funding)
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
+- [Jobs & Careers](#jobs--careers)
 
 ## Study for Free
 
@@ -294,6 +295,45 @@
 - [Institution of Engineers Singapore (IES)](https://www.ies.org.sg/membership/student-member-information/) - National engineering body; full-time engineering students at local ITEs, polys and universities join free.
 - [IEEE Singapore Section](https://ieeesingapore.org/) - Local IEEE section coordinating technical chapters, affinity groups and university student branches.
 - [Association of Information Security Professionals (AiSP)](https://www.aisp.sg/) - Cybersecurity body behind the QISP certification, with communities of practice and student mentoring.
+
+## Jobs & Careers
+
+### China
+
+- [National University Student Employment Service Platform (国家大学生就业服务平台)](https://24365.ncss.cn/) - MOE-run public service with graduate job listings, internships, online job fairs and career guidance.
+- [iGuopin (国聘)](https://www.iguopin.com/) - Recruitment platform for jobs at central and other state-owned enterprises, including campus hiring.
+- [Nowcoder (牛客网)](https://www.nowcoder.com/) - Job prep site with written test practice, coding problems, interview notes and campus recruiting posts.
+- [Huawei Careers (华为招聘)](https://career.huawei.com/reccampportal/portal5/index.html) - Campus and experienced hiring for the telecom and device maker, in China and worldwide.
+- [Tencent Campus Recruiting (腾讯校招)](https://join.qq.com/) - Official site for the internet company's hiring programs for students and new graduates.
+- [ByteDance Campus Recruiting (字节跳动校园招聘)](https://jobs.bytedance.com/campus) - Graduate roles and student internships at the maker of Douyin, Toutiao and Feishu.
+- [Baidu Campus Recruiting (百度校园招聘)](https://talent.baidu.com/jobs/) - Graduate hiring, the AIDU program for AI research talent, and internships at the search and AI company.
+- [BYD Careers (比亚迪招聘)](https://job.byd.com/portal/pc/#/home) - Official recruiting portal of the electric vehicle maker, linked from byd.com.
+
+### Japan
+
+- [Hello Work Internet Service (ハローワークインターネットサービス)](https://www.hellowork.mhlw.go.jp/) - MHLW job search site listing openings registered at public Hello Work employment offices nationwide.
+- [National Civil Service Careers for STEM Students (理系学生の皆さんへ)](https://www.jinji.go.jp/saiyo/syokai/gijutsu/gijutsu-top.html) - National Personnel Authority guide to civil service exams and technical careers for STEM students.
+- [JREC-IN Portal (研究人材のためのキャリア支援ポータル)](https://jrecin.jst.go.jp/) - JST portal listing research, faculty and postdoc positions in Japan, with career support content.
+- [Rikunabi (リクナビ)](https://job.rikunabi.com/) - Recruit's job site for new graduates, listing internships, company openings and job-hunting guides.
+- [Mynavi (マイナビ)](https://job.mynavi.jp/) - Job site for new and recent graduates with company entries, info session booking and hiring schedules.
+
+### South Korea
+
+- [Work24 (고용24)](https://www.work24.go.kr/) - Ministry of Employment and Labor portal for job listings, training vouchers and youth employment programs.
+- [Nara Iljeo (나라일터)](https://www.gojobs.go.kr/) - Government job portal listing civil service and public sector openings, including youth intern posts.
+- [Job ALIO (공공기관 채용정보 시스템)](https://job.alio.go.kr/) - Ministry of Economy and Finance system listing recruitment notices from Korean public institutions.
+- [Worldjob+ (월드잡플러스)](https://www.worldjob.or.kr/) - HRD Korea portal for overseas job openings, country information and K-Move training programs.
+- [Youth Center (온통청년)](https://www.youthcenter.go.kr/) - Government portal for searching youth policies and programs, youth spaces and counseling services.
+- [Saramin (사람인)](https://www.saramin.co.kr/) - Job platform with openings, company information, salary data and interview reviews.
+- [JobKorea (잡코리아)](https://www.jobkorea.co.kr/) - Job platform with large-company recruitment news, startup reviews, salary data and interview reviews.
+
+### Singapore
+
+- [MyCareersFuture](https://www.mycareersfuture.gov.sg/) - National job portal where employers in Singapore advertise vacancies.
+- [Careers@Gov](https://www.careers.gov.sg/) - Jobs across 16 ministries and more than 50 statutory boards in the Singapore Public Service.
+- [GovTech Technology Associate Programme (TAP)](https://www.tech.gov.sg/careers/students-and-graduates/technology-associate-programme/) - Three-year graduate programme with job rotations and training, for final-year students and fresh graduates.
+- [Graduate Employment Survey (GES)](https://www.moe.gov.sg/post-secondary/overview/autonomous-universities) - Yearly survey of graduates from NUS, NTU, SMU, SUTD, SIT and SUSS, with results for each university.
+- [Open Government Products Careers](https://www.open.gov.sg/careers/) - Engineering, design and product roles building public digital services in Singapore.
 
 ## Contributing
 
