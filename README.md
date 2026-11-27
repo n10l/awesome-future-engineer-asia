@@ -8,7 +8,7 @@
 
 > What engineering students in China, Japan, South Korea and Singapore need beyond the degree: free courses, exams, internships, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 25 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 27 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -20,6 +20,7 @@
 - [Competitions](#competitions)
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
+- [Communities & Channels](#communities--channels)
 
 ## Study for Free
 
@@ -334,6 +335,44 @@
 - [GovTech Technology Associate Programme (TAP)](https://www.tech.gov.sg/careers/students-and-graduates/technology-associate-programme/) - Three-year graduate programme with job rotations and training, for final-year students and fresh graduates.
 - [Graduate Employment Survey (GES)](https://www.moe.gov.sg/post-secondary/overview/autonomous-universities) - Yearly survey of graduates from NUS, NTU, SMU, SUTD, SIT and SUSS, with results for each university.
 - [Open Government Products Careers](https://www.open.gov.sg/careers/) - Engineering, design and product roles building public digital services in Singapore.
+
+## Communities & Channels
+
+### China
+
+- [Gitee (码云)](https://gitee.com/) - Git code hosting and DevOps platform based in China, used by many companies and open-source groups.
+- [ModelScope (魔搭社区)](https://www.modelscope.cn/) - Open model hub with models, datasets and online demos in one place.
+- [OpenI (启智社区)](https://openi.pcl.ac.cn/) - Peng Cheng Laboratory's open-source AI platform with code hosting, datasets and shared GPU and NPU compute.
+- [Datawhale](https://www.datawhale.cn/) - Open-source AI learning community running group study programs, reaching students at 2,000+ universities.
+- [Luogu (洛谷)](https://www.luogu.com.cn/) - Online judge founded in 2013 for NOIP, NOI and ICPC practice, with problem sets, solutions and forums.
+- [Tsinghua Open Source Mirror (清华大学开源软件镜像站)](https://mirrors.tuna.tsinghua.edu.cn/) - Run by Tsinghua's TUNA student club for fast downloads of open-source software and Linux images in China.
+- [Bilibili Knowledge (哔哩哔哩知识区)](https://www.bilibili.com/c/knowledge/) - Section of the video site with tutorials, lectures and science explainers.
+
+### Japan
+
+- [connpass](https://connpass.com/) - Event platform where Japanese IT communities create groups and post study sessions and meetups.
+- [Qiita](https://qiita.com/) - Knowledge-sharing site where engineers post programming tips and notes, with yearly Advent Calendars.
+- [Zenn](https://zenn.dev/) - Platform for engineers to publish technical articles and books, with themed writing contests.
+- [JAWS-UG (AWS User Group Japan)](https://jaws-ug.jp/) - Nationwide AWS user community with local chapters, study meetups and a shared Slack workspace.
+- [PyCon JP Association (一般社団法人PyCon JP Association)](https://www.pycon.jp/) - Nonprofit that organizes the PyCon JP conference and Python Boot Camp workshops around Japan.
+
+### South Korea
+
+- [OKKY](https://okky.kr/) - Developer community for technical Q&A, articles, career discussions, networking and IT event listings.
+- [velog (벨로그)](https://velog.io/) - Blogging service for developers to publish technical posts, study notes and project write-ups.
+- [GeekNews](https://news.hada.io/) - Korean news feed on development, technology, AI, open source and startups, with newsletter and bot feeds.
+- [PyCon Korea](https://pycon.kr/) - Annual conference of the Korean Python community.
+- [AWSKRUG (AWS 한국사용자모임)](https://www.awskr.org/) - AWS Korea user group with topic-based small groups, meetups and a yearly Community Day.
+- [Pseudo Lab (가짜연구소)](https://pseudo-lab.com/) - Nonprofit AI community of 5,600+ members running study groups and open research projects.
+- [NAVER D2](https://d2.naver.com/home) - NAVER's developer platform publishing engineering blog posts on topics such as AI agents and mobile apps.
+
+### Singapore
+
+- [NUS Hackers](https://www.nushackers.org/) - Student group running weekly Friday Hacks talks, Hackerschool workshops and the Hack&Roll hackathon.
+- [Engineers.SG](https://engineers.sg/) - Volunteer-run archive of recorded talks from Singapore tech meetups and conferences.
+- [SG Women in Tech](https://www.sgwomenintech.sg/) - IMDA initiative supporting women and girls in tech through community, events and the SG100WIT list.
+- [SGInnovate](https://www.sginnovate.com/) - Deep tech community offering traineeships, courses, events and job listings.
+- [Singapore Government Developer Portal](https://www.developer.tech.gov.sg/) - GovTech hub for government digital products and guidelines, plus Singapore's largest government tech event.
 
 ## Contributing
 
