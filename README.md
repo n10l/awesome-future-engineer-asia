@@ -8,7 +8,7 @@
 
 > What engineering students in China, Japan, South Korea and Singapore need beyond the degree: free courses, exams, internships, scholarships and competitions.
 
-<p align="center">Updated regularly · Last update 28 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 29 November 2026 · Links checked weekly · <a href="contributing.md">Add a resource</a></p>
 
 <p align="center"><img src="media/roadmap.png" width="75%" alt="What to learn in the AI era for every engineering branch"></p>
 
@@ -23,6 +23,7 @@
 - [Professional Bodies](#professional-bodies)
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
+- [For International Students](#for-international-students)
 
 ## Study for Free
 
@@ -375,6 +376,44 @@
 - [SG Women in Tech](https://www.sgwomenintech.sg/) - IMDA initiative supporting women and girls in tech through community, events and the SG100WIT list.
 - [SGInnovate](https://www.sginnovate.com/) - Deep tech community offering traineeships, courses, events and job listings.
 - [Singapore Government Developer Portal](https://www.developer.tech.gov.sg/) - GovTech hub for government digital products and guidelines, plus Singapore's largest government tech event.
+
+## For International Students
+
+### China
+
+- [Chinese Government Scholarship via Campus China (中国政府奖学金)](http://www.campuschina.org/) - CSC's official site for online applications to state scholarships for bachelor's, master's and PhD study.
+- [Study in China (留学中国)](https://www.studyinchina.edu.cn/) - Official portal for international students with university and program search, visa help and living guides.
+- [China Scholastic Competency Assessment (来华留学本科入学学业水平测试)](https://csca.cn/) - CSC-run admission test for international applicants to Chinese bachelor's programs, covering Chinese and math.
+- [Chinese Tests Service Website (中文考试服务网)](https://www.chinesetest.cn/) - Official site for HSK and other Chinese proficiency tests, with exam calendars, registration and scores.
+- [China Visa Application Service Center (中国签证申请服务中心)](https://www.visaforchina.cn/) - Official network of centers abroad that accept Chinese visa applications, listed by country and city.
+
+### Japan
+
+- [Study in Japan (日本留学情報サイト)](https://www.studyinjapan.go.jp/en/) - JASSO's government-approved guide to studying in Japan, covering schools, exams, scholarships and visas.
+- [MEXT Scholarship (国費外国人留学生制度)](https://www.mext.go.jp/en/policy/education/highered/title02/detail02/sdetail02/1373897.htm) - Japanese government scholarship for international students in degree, research and training programs.
+- [EJU (日本留学試験)](https://www.jasso.go.jp/en/ryugaku/eju/) - JASSO exam that Japanese universities use to assess international applicants for undergraduate entry.
+- [Student Residence Status (在留資格「留学」)](https://www.moj.go.jp/isa/applications/status/student.html) - Immigration Services Agency page on the Student status of residence, eligibility and application documents.
+- [Sakura Science Exchange Program (さくらサイエンスプログラム)](https://ssp.jst.go.jp/en/) - JST program funding short visits to Japan for young people from abroad to experience science and technology.
+- [Vulcanus in Japan (EU-Japan Centre)](https://www.eu-japan.eu/events/vulcanus-japan) - Eight-month program for EU engineering and science students: a Japanese course, then a company traineeship.
+- [NII International Internship Program (国立情報学研究所)](https://www.nii.ac.jp/en/about/international/mouresearch/) - Informatics research internships of about 2 to 5 months at NII for students from partner institutions.
+- [Tokyo Employment Service Center for Foreigners (東京外国人雇用サービスセンター)](https://jsite.mhlw.go.jp/tokyo-foreigner/) - MHLW Hello Work center helping international students find jobs in Japan, including joint job fairs.
+
+### South Korea
+
+- [Study in Korea](https://www.studyinkorea.go.kr/) - NIIED portal on studying in Korea, covering universities, language requirements, scholarships and visas.
+- [Global Korea Scholarship (GKS, 정부초청외국인장학생)](https://www.studyinkorea.go.kr/ko/plan/scholarship.do) - Korean government scholarship for international students in undergraduate and graduate programs.
+- [TOPIK (한국어능력시험)](https://www.topik.go.kr/) - Official Korean language proficiency test, often required for admission and work in Korea.
+- [HiKorea](https://www.hikorea.go.kr/) - Government e-service for foreign residents covering visas, residence permits and online applications.
+- [K-STAR Visa Track (K-STAR 비자트랙)](https://www.moj.go.kr/bbs/moj/189/601519/artclView.do) - Ministry of Justice track letting recommended STEM graduates get F-2 residence without a job offer.
+
+### Singapore
+
+- [Student's Pass (ICA)](https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass) - Requirements and application steps for the pass foreigners need to study full-time in Singapore.
+- [MOE Tuition Grant Scheme](https://www.moe.gov.sg/financial-matters/tuition-grant-scheme) - Lowers fees for selected courses; international and PR recipients serve a 3-year bond after graduating.
+- [Work Pass Exemption for Foreign Students](https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students) - Students at listed schools may work up to 16 hours a week in term, during vacations, or on credit internships.
+- [Training Employment Pass](https://www.mom.gov.sg/passes-and-permits/training-employment-pass) - Pass for foreign students and trainees doing practical training in professional or specialist roles.
+- [Work Holiday Programme](https://www.mom.gov.sg/passes-and-permits/work-holiday-programme) - Lets eligible students and young graduates work and holiday in Singapore for 6 months.
+- [Employment Pass Eligibility](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility) - Two-stage test: a qualifying salary, rising to S$6,000 for new applications from 2027, then COMPASS points.
 
 ## Contributing
 
