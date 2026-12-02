@@ -28,6 +28,7 @@
 - [Jobs & Careers](#jobs--careers)
 - [Communities & Channels](#communities--channels)
 - [For International Students](#for-international-students)
+- [Related](#related)
 
 ## Study for Free
 
@@ -418,6 +419,13 @@
 - [Training Employment Pass](https://www.mom.gov.sg/passes-and-permits/training-employment-pass) - Pass for foreign students and trainees doing practical training in professional or specialist roles.
 - [Work Holiday Programme](https://www.mom.gov.sg/passes-and-permits/work-holiday-programme) - Lets eligible students and young graduates work and holiday in Singapore for 6 months.
 - [Employment Pass Eligibility](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility) - Two-stage test: a qualifying salary, rising to S$6,000 for new applications from 2027, then COMPASS points.
+
+## Related
+
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
 
 ## Contributing
 
